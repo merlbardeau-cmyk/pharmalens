@@ -6,24 +6,39 @@
 
 ## 1. EDQM – Datenzugang Certificates of Suitability (CEP)
 
-**Kanal:** EDQM HelpDesk (Kategorie «Certification of Substances»)
-**Betreff:** Request for structured data access – CEP database (commercial reuse)
+**Kanal:** www.edqm.eu → HelpDesk (kostenloses EDQM-Konto nötig), Kategorie «Certification of Substances (CEP)», sonst «Databases»
+**Hinweis:** Nicht CombiStats (das ist eine Statistik-Software, keine Datenlizenz).
+**Subject:** Request for structured data access to the CEP database (commercial reuse with attribution)
 
-Dear EDQM Certification Department,
+Dear EDQM Certification of Substances Department,
 
-we are building a regulatory intelligence database covering active substances authorised in the EU/EEA, Switzerland and the UK. The public CEP search on extranet.edqm.eu is excluded from automated access by robots.txt, which we fully respect.
+I am writing on behalf of [Company name], [City, Country]. We are developing PharmaLens, a regulatory intelligence service that maps active pharmaceutical ingredients, their manufacturers and the finished products authorised in the EU/EEA, Switzerland and the United Kingdom. Every data point in our service is shown with its official source and a link to the original record.
 
-We therefore request structured access to the CEP database (substance, Ph. Eur. monograph number, certificate number, holder, manufacturing site, status, issue / last revision date), for example as a periodic export, a licensed data feed or an API.
+The public CEP search on extranet.edqm.eu is excluded from automated access by your robots.txt, and we fully respect this. We are therefore asking whether structured access to the CEP data can be granted, for example as a periodic export file, a licensed data feed or an API.
 
-Please let us know:
-1. whether such access is available and under which licence and fee terms,
-2. the permitted scope of reuse (internal analysis / display to paying subscribers with source attribution),
-3. the update frequency of the data provided.
+The data fields we would need are:
+- substance name and Ph. Eur. monograph number
+- CEP number and certificate type (chemical, TSE, herbal)
+- holder name and country
+- manufacturing site(s) as stated on the certificate
+- status (valid, suspended, withdrawn, expired)
+- date of issue and date of the latest revision
 
-Each data point will be displayed with "Source: EDQM" and a link to the official record.
+Could you please let us know:
+1. whether such access is available, and under which licence and fee conditions;
+2. the permitted scope of reuse – specifically internal analysis, and display to paying subscribers with the attribution "Source: EDQM" and a link to the official record;
+3. the available update frequency;
+4. any technical or volume limits we should observe.
 
-Kind regards
-[Name, Firma, Funktion]
+We would not use the data to imply EDQM endorsement, and we would not alter certificate statuses. Changes on your side would be reflected at the next update, with the date of retrieval shown next to each record.
+
+If a different department or a formal licence agreement is the right route, I would be grateful if you could point me to it.
+
+Kind regards,
+[First name Last name]
+[Function], [Company name]
+[Business e-mail] · [Phone]
+[Company website]
 
 ---
 
